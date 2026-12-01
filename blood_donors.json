@@ -655,6 +655,14 @@
       "village": "চুলাশ",
       "phone": "01883028079",
       "available": true
+    },
+    {
+      "name": "Shamol Chandra Das",
+      "blood": "O+",
+      "union": "দেবীদ্বার",
+      "village": "বারেরা",
+      "phone": "01852198621",
+      "available": true
     }
   ]
 }

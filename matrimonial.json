@@ -374,6 +374,21 @@
       "whatsapp": "01835840431",
       "photo": "",
       "createdAt": "১২ ডিসেম্বর, ২০২৬"
+    },
+    {
+      "type": "পাত্রী",
+      "name": "নাজমা আক্তার",
+      "age": "17",
+      "religion": "ইসলাম",
+      "maritalStatus": "অবিবাহিত",
+      "height": "5 ফুট  3",
+      "education": "ক্লাস 9",
+      "occupation": "পড়াশোনা",
+      "union": "১০নং দক্ষিণ  গুনাইঘর",
+      "phone": "01904739475",
+      "whatsapp": "",
+      "photo": "",
+      "createdAt": "১৪ ডিসেম্বর, ২০২৬"
     }
   ]
 }
